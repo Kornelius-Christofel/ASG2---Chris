@@ -1,0 +1,13 @@
+# COMP6047001 - Algorithm and Programming
+# Assignment: Print Name and Favorite Programming Language
+
+def print_name_and_language():
+    print("=== Personal Info ===")
+    name = "Chris"  # Ganti dengan nama kamu
+    favorite_language = "Python"  # Ganti dengan bahasa favorit kamu
+    print("My name is:", name)
+    print("My favorite programming language is:", favorite_language)
+
+
+if __name__ == "__main__":
+    print_name_and_language()
